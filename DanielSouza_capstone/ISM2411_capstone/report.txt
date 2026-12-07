@@ -1,0 +1,41 @@
+Small-Business Loan Portfolio Analysis
+
+Daniel Souza · ISM2411 Capstone · December 2026
+
+Business questions
+
+Which industries make the bank money, and which lose it?
+
+Do riskier borrowers pay enough extra interest to cover the losses?
+
+Do longer-term or larger loans default more often and earn less?
+
+Which Florida region has the best default rate and profit per loan, and does its industry mix explain the difference?
+
+The data covers 4,960 loans ($503.6 million) after removing 40 duplicate rows. 10.4% of loans defaulted. Loans that did not default earned $25.95 million, defaults lost $27.09 million, and the portfolio is down $1.13 million to date.
+
+1. Which industries make the bank money, and which lose it?
+
+Restaurants lost $4.61 million, with a 19.8% default rate against 10.4% overall. Construction lost $0.83 million, Retail $0.74 million and Agriculture $0.26 million. Technology earned $1.97 million, Professional Services $1.71 million, Healthcare $1.39 million and Transportation $0.23 million.
+
+2. Do riskier borrowers pay enough extra interest to cover the losses?
+
+No. Borrowers below 620 paid an average 13.8% interest, compared with 7.3% for 740+, but defaulted 26.6% of the time (vs. 3.4%) and lost $6.58 per $100 lent (vs. a $2.18 gain). All three bands below 700 lost money ($4.80 million in total), while loans at 700 and above earned $3.59 million. 91 loans with no credit score are excluded here.
+
+3. Do longer-term or larger loans default more often and earn less?
+
+There is no clear pattern. Default rates ranged only from 9.3% to 11.1% across loan terms and from 9.7% to 11.0% across loan sizes. Only 60-month loans (+$0.70 per $100) and loans of $200,000 or more (+$0.38) are profitable, but this is not a strong correlation and not important enough to produce a lending rule out of these numbers.
+
+4. Which Florida region has the best default rate and profit per loan, and does its industry mix explain the difference?
+
+Tampa Bay performed best with a 9.3% default rate and +$226 per loan. South Florida had the highest default rate (11.0%) and Central Florida the lowest profit (-$564 per loan). Based on industry mix alone, every region would default at 10.2% to 10.5%, so the mix explains little of the gap as the gap is small and could be due to chance. 128 loans with no region are left out of the chart.
+
+Conclusion
+
+The losses found in the bank’s records are concentrated the most in two large groups, being restaurant loans and those to borrowers with credit scores below 620. (1,129 loans or ~23% of loans). These loans defaulted 20.8% of the time and lost $6.17 million, while the remaining loans earned $5.03 million. So far, the bank is down $1.13 million on this portfolio which may not seem grand compared to the $503.6 million lent, but a fix to the loss of $6.17 million could provide generous returns.
+
+A potential solution would be to require stricter review for these two groups, such as more collateral before approving them, and reviewing (and altering) pricing and approval standards for scores from 620 to 699. Raising interest rates alone is not enough as higher payments may themselves make default more likely, something that this data is unable to validate or invalidate.
+
+Limitations: The figures are based on two high-risk groups and are not a forecast of the bank’s savings, as many loans are still current or late and so results can change. These results are primarily associations, not to be mistaken with causational indicators.
+
+AI disclosure: Claude was used to assist in the production of the charts and drafting of the format for the report.
